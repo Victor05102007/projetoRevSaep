@@ -1,0 +1,167 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.login {
+  width: 100%;
+  height: 100vh;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  position: relative;
+  justify-content: center;
+}
+
+.login__left,
+.login__right {
+  width: 50%;
+  height: 100%;
+}
+
+.login__left {
+  background-color: black;
+}
+
+.login__right {
+  background: linear-gradient(135deg, #ebeaea 0%, #f51bea 50%, #0ecfff 100%);
+  background-size: 300% 300%;
+  animation: moverGradiente 4s ease-in-out infinite;
+}
+
+
+@keyframes moverGradiente {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.login__overlay {
+  position: absolute;
+  width: 90%;
+  height: 90%;
+  box-shadow: 0 10px 10px black;
+  overflow: hidden;
+}
+
+.Title {
+  color: white;
+  font-size: 2rem;
+}
+
+.subTitle {
+  color: white;
+  font-size: 20px;
+  font-style: italic;
+}
+
+.login .login__formContainer {
+  width: 50%;
+  padding: 0px 50px;
+  display: flex;
+  flex-direction: column;
+}
+
+.login__form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 90px;
+}
+
+label {
+  color: white;
+  display: flex;
+  flex-direction: column;
+  margin: 10px
+}
+
+input {
+  color: rgb(246, 240, 240);
+  height: 40px;
+  margin: 10px;
+  gap: 15px;
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid white;
+}
+
+.login__forgot {
+  display: flex;
+  flex-direction: column;
+  margin: 10px;
+  background: -webkit-linear-gradient(#ebeaea, #f51bea, #0ecfff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.login__button {
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(135deg, #ebeaea 0%, #f51bea 50%, #0ecfff 100%);
+  margin-top: 20px;
+  border-radius: 20px;
+  cursor: pointer;
+  animation: moverGradiente 4s ease-in-out infinite;
+  background-size: 300% 300%;
+  transition: transform 0.3s ease
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+
+
+.imagemPersonagem {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.ChibiYunara {
+  position: absolute;
+  bottom: -53px;
+  right: 50px;
+  overflow: hidden;
+}
+
+.TFTlogo {
+  position: absolute;
+  width: 550px;
+  height: 250px;
+  right: 144px;
+}
+
+.loginsingUpButton {
+  background: linear-gradient(135deg, #ebeaea 0%, #f51bea 50%, #0ecfff 100%);
+  animation: moverGradiente 4s ease-in-out infinite;
+  background-size: 300% 300%;
+  transition: transform 0.3s ease
+}
+
+.login_singUp {
+  display: flex;
+  flex-direction: row;
+  position: absolute;
+  gap: 10px;
+  bottom: 30px;
+}
